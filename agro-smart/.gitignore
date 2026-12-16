@@ -1,0 +1,30 @@
+# secrets
+.env
+
+# Java
+target/
+*.class
+
+# Flutter
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# model weights and datasets
+ai-service/disease_detection/model/*
+!ai-service/disease_detection/model/.gitkeep
+ai-service/disease_detection/dataset/
+
+# IDE and OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+*.log
